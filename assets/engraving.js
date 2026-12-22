@@ -76,7 +76,7 @@ window.Engraving = (() => {
   const portrait = document.getElementById('portrait'), contact = document.getElementById('contact');
   const still = matchMedia('(prefers-reduced-motion: reduce)');
   let from = SHAPES[root.dataset.theme], to = from, blend = 1, inks = [], paused = still.matches;
-  let time = 0, last = 0, drawn = still.matches ? 1 : 0, w = 0, h = 0, queued = false;
+  let time = 0, last = 0, drawn = still.matches ? 1 : 0, w = 0, h = 0, queued = false, born = 0;
   const wave = { x: 0, y: 0, age: 99 };
   const mouse = { x: -9999, y: -9999, push: 0, want: 0 };
 
@@ -90,10 +90,11 @@ window.Engraving = (() => {
   }
   function frame(now) {
     queued = false;
+    born = born || now;
     const dt = Math.min(.05, (now - last) / 1000 || 0);
     last = now;
     if (!paused) time += dt;
-    if (drawn < 1) drawn = Math.min(1, drawn + dt / 2.2);
+    if (drawn < 1) drawn = Math.min(1, (now - born) / 1800);  // real time, so a slow first load still finishes
     if (blend < 1) blend = Math.min(1, blend + dt / 1.1);
     if (wave.age < 5) wave.age += dt;
     mouse.push += (mouse.want - mouse.push) * Math.min(1, dt * 6);

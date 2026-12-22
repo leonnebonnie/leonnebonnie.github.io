@@ -9,6 +9,7 @@
 
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;background:var(--bg)}
+@media (min-width:100rem){html{font-size:clamp(16px,1vw,24px)}}
 body{margin:0;color:var(--fg);font:400 1.0625rem/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
 h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}
 ul,ol{list-style:none}
@@ -21,7 +22,7 @@ a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:2px}
 header,main{position:relative}
 
 h1,h2,.fig,.jobs time,.jobs h3{font-stretch:68%;font-weight:830;letter-spacing:-.012em}
-h1{font-size:clamp(3.4rem,min(10.1vw,18.5svh),10.5rem);line-height:.87}
+h1{font-size:clamp(3.4rem,min(9.9vw,18.5svh),10.5rem);line-height:.87}
 h1 span{display:block;white-space:nowrap}
 h2{font-size:clamp(3rem,7.6vw,6.75rem);line-height:.9;text-wrap:balance}
 h3{font-size:1.1875rem;font-weight:700;line-height:1.3}
