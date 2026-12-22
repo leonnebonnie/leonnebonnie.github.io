@@ -133,6 +133,14 @@ caption{text-align:left;font-weight:750;font-size:1.1875rem;padding:0 1.1rem .2r
 .notes{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:3rem;perspective:1200px}
 .banknote{position:relative;display:grid;grid-template-rows:auto auto 1fr;aspect-ratio:2.15/1;padding:clamp(1rem,2vw,1.75rem);border-radius:.75rem;overflow:hidden;color:#1d0b33;text-decoration:none;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s ease-out}
 .n1{background:#ffc93c}.n2{background:#ff9b80}.n3{background:#8fe3ff}.n4{background:#ffb3d9}
+.n5{background:#8ff0bd}
+.wide{grid-column:1/-1}
+.wide .banknote{aspect-ratio:auto;min-height:clamp(20rem,30vw,27rem)}
+.wide .fig{font-size:clamp(4.6rem,14vw,12.5rem)}
+.wide .unit{font-size:1.1875rem;max-width:24rem}
+.wide .what{max-width:30rem;margin-top:2rem}
+.wide .what b{font-size:1.5rem}
+.wide .banknote .seal{height:auto;width:56%;top:50%;right:-9%;translate:0 -50%}
 .banknote:focus-visible{outline-color:#fff}
 .banknote .seal{position:absolute;height:150%;aspect-ratio:1;right:-14%;top:-25%;opacity:.6}
 .banknote>span{position:relative}
@@ -182,6 +190,7 @@ caption{text-align:left;font-weight:750;font-size:1.1875rem;padding:0 1.1rem .2r
  .jobs-cut s{display:inline;margin-right:.75rem}
  .banknote{aspect-ratio:1.7/1}
  .banknote .seal{right:-38%;opacity:.42}
+ .wide .banknote .seal{width:105%;right:-52%;opacity:.3}
  .purse{left:50%;right:auto;translate:-50% 0}
  .purse button{width:2.5rem;height:2.5rem}
 }
